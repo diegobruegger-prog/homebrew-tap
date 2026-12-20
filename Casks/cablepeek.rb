@@ -1,6 +1,6 @@
 cask "cablepeek" do
-  version "0.14"
-  sha256 "e7424debaf155273db5bce7c3a8d0a2f6c6838fd977a8e3aa9968a500c09abc0"
+  version "0.15"
+  sha256 "04a00b04223d13be71972dff78dc6c197e7995b49738055f0eade8dbdc7e3fc3"
 
   url "https://github.com/diegobruegger-prog/cablepeek/releases/download/v#{version}/CablePeek.zip"
   name "CablePeek"
